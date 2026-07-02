@@ -1,0 +1,4 @@
+# mfa align -c config. Singing needs a much wider search beam than speech;
+# the defaults (10/40) produce NoAlignmentsError on a full song.
+beam: 1000
+retry_beam: 4000
